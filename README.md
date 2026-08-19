@@ -1,3 +1,5 @@
+
+
 # cheatsheet wallpapers
 
 Conventions:
@@ -5,6 +7,7 @@ Conventions:
 - Each folder contains an independent set of cheatsheet sources, makefiles, and instructions.
 - Sources of the source/material/asset files are usually listed in `SOURCE`
 - Original documents (e.g. `README.md`, `Makefile`) are renamed with a `_orig` suffix.
+- Build scripts require ImageMagick's `convert` command.
 
 ## showcases
 
